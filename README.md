@@ -1,117 +1,71 @@
-<h1 align="center">Hi there, I'm Dhanush M 👋</h1>
-<h3 align="center">IT Support Executive · ERP & POS Support · SQL · Power BI</h3>
+<div align="center">
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=dhanushmaranii2604&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
-</p>
+# Hi, I'm Dhanush M 👋
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/dhanush-thetechie/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:dhanushmaranii@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/dhanushmaranii2604">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://github.com/dhanushmaranii2604/dhanushmaranii2604/raw/main/Dhanush_M_Resume.pdf">
-    <img src="https://img.shields.io/badge/Download_Resume-4285F4?style=for-the-badge&logo=google-drive&logoColor=white" alt="Download Resume" />
-  </a>
-</p>
+### IT Support Executive · ERP & POS Application Support · SQL · Power BI
+
+L1/L2 support for **Ginesys ERP & POS** across multiple retail clients, building automation and reporting with **Python, SQL and Power BI**.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dhanush-thetechie/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dhanushmaranii@gmail.com)
+[![Resume](https://img.shields.io/badge/Download_Resume-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)](https://github.com/dhanushmaranii2604/dhanushmaranii2604/raw/main/Dhanush_M_Resume.pdf)
+
+</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-I am an MCA graduate and IT Support Executive at **Wildfox Business Advocacy (WFX)**, providing L1/L2 support for **Ginesys ERP and POS applications** across retail client environments.
+MCA graduate working as an **IT Support Executive at Wildfox Business Advocacy (WFX)** in Bengaluru. I handle roughly **10–20 incident and service-request tickets a day** through Ginesys Care while working within SLA targets, and I use SQL, Python and Power BI to automate routine work and build reports.
 
-- 🔧 Troubleshoot ERP/POS incidents, application errors, and transaction issues.
-- 🗄️ Work with Oracle database environments through TOAD for configuration and validation.
-- 📊 Build practical SQL and Power BI reports to turn support data into useful business insights.
-- 🎯 Growing toward an **Application Support Engineer / Data Analyst** role.
+🎯 **Growing toward:** ERP Techno-Functional Consultant / Data Analyst roles
 
-## 💼 Current Role
+## 🏆 Highlights
 
-**IT Support Executive** · Wildfox Business Advocacy (WFX) · Bengaluru, India · *May 2026 – Present*
-
-- Deliver L1/L2 technical support for Ginesys ERP and POS applications across multiple retail client stores, resolving **10–20 incident tickets daily** while meeting defined SLA targets.
-- Diagnose root-cause issues in ERP/POS transactions and application errors, coordinating with internal teams and retail clients to resolve incidents efficiently.
-- Work with Oracle database environments through TOAD, performing configuration and validation tasks to support ERP data accuracy and MIS reporting.
-- Configure Ginesys ERP admin utilities such as **Barcode Print Configuration, Numbering Scheme, and Data Import** across Admin, Inventory, Sales & Distribution, and POS Management modules.
-- Provide hands-on support and end-user training to retail store staff using Outlook, AnyDesk, and UltraViewer for remote assistance.
-
-## 🏆 Key Achievements
-
-- **Built an Internal ERP Reporting Dashboard:** Created an interactive ticket-status dashboard using SQL and Power BI to track incident volume, resolution timelines, and operational performance.
-- **SLA Compliance:** Consistently resolved **10–20 L1/L2 ERP/POS tickets daily** while meeting service-level targets across multiple retail clients.
-- **ERP Configuration Support:** Improved data accuracy and supported smooth retail operations by configuring core modules and validating transactional data.
-
-## 🧰 Core Competencies & Technical Skills
-
-| Category | Skills |
-| :--- | :--- |
-| **IT & Systems Support** | L1/L2 Support, Root Cause Analysis, Incident Management, Windows OS, Software Installation & Configuration, System Troubleshooting, Basic Networking, Remote Support (AnyDesk, UltraViewer, RDP) |
-| **ERP & POS Systems** | Ginesys ERP, Ginesys POS, Ginesys Care, ITRM Ticket Management, Barcode Print Configuration, Numbering Scheme, Data Import |
-| **Databases & Reporting** | Oracle, MySQL, TOAD, Power BI, KPI Dashboards, MS Excel (Pivot Tables, VLOOKUP, Advanced Formulas) |
-| **Programming & Scripting** | Python, SQL, Flask |
-| **Client Handling** | End-User Training, Stakeholder Communication, Client Handling, Technical Documentation |
-
-## 🛠️ Tech Stack
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
-  <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
-  <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows" />
-</p>
-
-## 🌱 Currently Learning
-
-- **SQL:** Joins, subqueries, window functions, and query optimization using MySQL Workbench.
-- **Power BI:** Data modeling, Power Query, DAX, and dashboard design through Microsoft Learn.
-- **ITIL Foundation:** IT service management concepts to improve support processes and service quality.
+- ⚙️ **Purchase order automation:** cut PO creation in Ginesys ERP to about 2 minutes, removing repetitive manual entry
+- 📊 **Ticket visibility:** built a SQL + Power BI ticket-status report so management can check open tickets without chasing the support team
+- 👥 **Bulk user onboarding:** automated user creation with site assignment in Ginesys, so new store users are set up faster and with fewer errors
+- ✅ **Data accuracy:** reconcile ERP data in Oracle (TOAD) so MIS reports stay accurate
 
 ## 📌 Featured Projects
 
-### 🔹 [Sales Forecasting & Business Intelligence Dashboard](https://github.com/dhanushmaranii2604/Sales-Forecasting-Business-Intelligence-)
+| Project | What it does | Tech |
+|---|---|---|
+| [**RetailIQ**](https://github.com/dhanushmaranii2604/retailiq-app) | AI assistant that answers sales, profit and stock questions in English, Hindi, Kannada and Telugu using read-only data tools, with Telegram reports and automated supplier-wise reordering | `Python` `FastAPI` `MCP` `SQLite` `Groq LLM` `Telegram` |
+| [**Incident Management System**](https://github.com/dhanushmaranii2604/incident-management-system) | Incident platform handling ~10k signals/sec with a ring buffer, debouncing, Strategy & State patterns, RCA-gated closure with MTTR, and a live dashboard | `Node.js` `React` `WebSocket` `MongoDB` `PostgreSQL` `Redis` `Docker` |
+| [**Sales Forecasting & BI Dashboard**](https://github.com/dhanushmaranii2604/Sales-Forecasting-Business-Intelligence-) | End-to-end sales analytics: data cleaning, SQL analysis, a 3-month moving-average forecast and Power BI-style dashboard views | `Python` `Pandas` `SQL` `Power BI` |
+| [**Plant Disease Detection**](https://github.com/dhanushmaranii2604/plant-disease-detection) | MCA project: Flask web app that screens plant leaf images with deep-learning and ML models, with user login, MySQL history and PDF reports | `Python` `TensorFlow` `Flask` `MySQL` |
 
-`Python` `SQL` `Power BI`
+## 🧰 Skills
 
-- Built a sales data analysis project using SQL operations such as `SELECT`, `WHERE`, `GROUP BY`, and `JOIN` to explore revenue trends and product performance.
-- Used Python scripts to clean and transform sales data before loading it into the reporting layer.
-- Created a Power BI dashboard to visualize sales performance by region and product through charts and KPI cards.
+| Area | Tools |
+|---|---|
+| **IT & Application Support** | L1/L2 support, root-cause analysis, incident management, Windows, AnyDesk, UltraViewer, RDP |
+| **ERP & POS** | Ginesys ERP, Ginesys POS, Ginesys Care, ITRM ticketing, barcode and numbering configuration, data import and migration |
+| **Data & Reporting** | SQL, Oracle (TOAD), MySQL, SQLite, Power BI, MS Excel |
+| **Programming** | Python, FastAPI, Flask, JavaScript, HTML, CSS, Git |
 
-### 🔹 [Visual Plant Disease Diagnosis using AI & Deep Learning](https://github.com/dhanushmaranii2604/plant-disease-detection)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-`Python` `TensorFlow` `Flask` `Deep Learning`
+## 🌱 Currently Learning
 
-- Trained a deep learning image-classification model using Python and TensorFlow on the PlantVillage dataset across multiple plant disease classes.
-- Preprocessed and augmented the image dataset through resizing, normalization, and augmentation to improve model accuracy and robustness.
-- Built a Flask-based web application where users upload a leaf image and receive disease predictions with suggested remedies.
+- **SQL:** joins, subqueries, window functions and query optimisation
+- **Power BI:** data modelling, Power Query, DAX and dashboard design
+- **ITIL Foundation:** IT service management concepts
 
-## 🎓 Education
+## 🎓 Education & Certifications
 
-- **Master of Computer Applications (MCA)** · Nitte Meenakshi Institute of Technology, Visvesvaraya Technological University (VTU) · 2023–2025 · CGPA: 7.17/10
-- **Bachelor of Computer Applications (BCA)** · Seshadripuram First Grade College, Bengaluru City University (BCU) · 2020–2023 · CGPA: 7.61/10
-
-## 📜 Certifications
-
-- **Data Analytics Essentials** — Cisco Networking Academy
-- **Data Visualization: Empowering Business with Effective Insights** — Forage
-- **Google Cloud Computing Foundations** — NPTEL · Credential ID: NPTEL24CS131S552806127
-- **Introduction to DevOps Tools** — Simplilearn · Credential ID: 7649959
+- **MCA**, Nitte Meenakshi Institute of Technology (VTU) · 2023–2025
+- **BCA**, Seshadripuram First Grade College (BCU) · 2020–2023
+- Data Analytics Essentials (Cisco) · Data Visualization (Forage) · Google Cloud Computing Foundations (NPTEL) · Introduction to DevOps Tools (Simplilearn)
 
 ## 📫 Let's Connect
 
-- 📧 **Email:** [dhanushmaranii@gmail.com](mailto:dhanushmaranii@gmail.com)
-- 💼 **LinkedIn:** [linkedin.com/in/dhanush-thetechie](https://www.linkedin.com/in/dhanush-thetechie/)
-- 📍 **Location:** Bengaluru, India
-- 🗣️ **Languages:** English, Kannada, Hindi, Telugu
-
----
-
-<p align="center">Thanks for visiting my profile! Feel free to explore my projects and connect with me.</p>
+📧 dhanushmaranii@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/dhanush-thetechie/) · 📍 Bengaluru, India · 🗣️ English, Kannada, Hindi, Telugu
