@@ -1,13 +1,21 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Hi, I'm Dhanush M. Keeping retail ERP running, turning its data into decisions." width="100%">
+# Hi, I'm Dhanush M 👋
+
+### ERP and Application Support Engineer · Bengaluru
+
+**Keeping retail ERP running. Turning its data into decisions.**
+
+🟢 Open to ERP, Application Support and IT Support roles
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-14B8A6?style=for-the-badge&logo=vercel&logoColor=white)](https://dhanushmaranii.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dhanush-thetechie/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dhanushmaranii@gmail.com)
-[![Resume](https://img.shields.io/badge/Resume-7C3AED?style=for-the-badge)](Dhanush_M_Resume.pdf)
+[![Resume](https://img.shields.io/badge/Resume-7C3AED?style=for-the-badge)](https://github.com/dhanushmaranii2604/dhanushmaranii2604/raw/main/Dhanush_M_Resume.pdf)
 
-<img src="assets/highlights.svg" alt="IT Support Executive at Wildfox; Ginesys ERP and POS; SQL, Power BI, Python; MCA 2025" width="100%">
+| 💼 Now | 🎯 Focus | 📊 Data | 🎓 Education |
+|:---:|:---:|:---:|:---:|
+| IT Support Executive<br>Wildfox Business Advocacy | Ginesys ERP and POS<br>L1 / L2 support | SQL, Power BI, Python<br>Reports and automation | MCA 2025<br>Nitte Meenakshi IT (VTU) |
 
 </div>
 
