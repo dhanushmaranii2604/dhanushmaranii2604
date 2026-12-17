@@ -4,6 +4,7 @@
 
 <br>
 
+[![Portfolio](https://img.shields.io/badge/Portfolio_Website-14B8A6?style=for-the-badge&logo=vercel&logoColor=white)](https://dhanushmaranii.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dhanush-thetechie/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dhanushmaranii@gmail.com)
 [![Resume](https://img.shields.io/badge/Download_Resume-2563EB?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/dhanushmaranii2604/dhanushmaranii2604/raw/main/Dhanush_M_Resume.pdf)
@@ -19,13 +20,16 @@
 
 ## 👨‍💻 About Me
 
-I'm an **IT Support Executive at Wildfox Business Advocacy (WFX)** in Bengaluru, supporting **Ginesys ERP and POS** for multiple retail clients. I resolve **10–20 incident and service-request tickets a day** within SLA, and I use **SQL, Python and Power BI** to automate routine work and build reports.
+> **Keeping retail ERP running. Turning its data into decisions.**
 
-**What I bring**
-- ⚙️ **Automation:** cut ERP purchase-order creation to about 2 minutes and automated bulk user creation with site assignment
-- 📊 **Reporting:** built a SQL + Power BI ticket-status report so management can see open tickets without chasing the support team
-- ✅ **Data accuracy:** reconcile ERP data in Oracle (TOAD) so MIS reports stay correct
-- 🤖 **AI for retail:** built RetailIQ, a multilingual AI assistant that only answers from real shop data
+I'm an **IT Support Executive at Wildfox Business Advocacy (WFX)**, Bengaluru, providing **L1/L2 support for Ginesys ERP and POS** across retail client stores. I handle **10–20 tickets a day** through Ginesys Care, validate data in Oracle (TOAD) and build reports with SQL and Power BI.
+
+| Area | What I do |
+|---|---|
+| 🛠️ **ERP & POS support** | Incident troubleshooting, root-cause analysis, configuration, user training |
+| 📊 **Data & reporting** | Ticket-status reports, data reconciliation, MIS accuracy |
+| ⚙️ **Automation** | Purchase-order creation in about 2 minutes, bulk user creation with site assignment |
+| 🤖 **AI for retail** | RetailIQ: sales, profit and stock answers in 4 languages |
 
 🎯 **Growing toward:** ERP Techno-Functional Consultant and Data Analyst roles
 
@@ -64,6 +68,8 @@ I'm an **IT Support Executive at Wildfox Business Advocacy (WFX)** in Bengaluru,
 
 <div align="center">
 <img src="assets/skills.svg" alt="Skills" width="100%">
+
+<sub>Databases: working knowledge · Programming: foundational knowledge, applied in personal projects</sub>
 </div>
 
 ---
@@ -73,7 +79,7 @@ I'm an **IT Support Executive at Wildfox Business Advocacy (WFX)** in Bengaluru,
 | | |
 |---|---|
 | **IT Support Executive**, Wildfox Business Advocacy (WFX) <br> *May 2026 – Present* | L1/L2 support for Ginesys ERP & POS across multiple retail clients. Root-cause analysis, ERP configuration, POS troubleshooting, data reconciliation in Oracle (TOAD), and end-user training. |
-| **Web Development Intern**, Digital Beam <br> *Apr 2025 – Jun 2025* | Built front-end projects in HTML, CSS and JavaScript: a calculator, an e-commerce prototype and a portfolio site. |
+| **Web Development Intern**, Digital Beam <br> *Apr 2025 – Jun 2025* | Built front-end projects in HTML, CSS and JavaScript: a resume builder, an e-commerce prototype and a calculator. |
 
 ## 🎓 Education & Certifications
 
@@ -84,6 +90,8 @@ I'm an **IT Support Executive at Wildfox Business Advocacy (WFX)** in Bengaluru,
 ---
 
 <div align="center">
+
+**Open to opportunities:** [Portfolio](https://dhanushmaranii.vercel.app/) · [Contact me](https://dhanushmaranii.vercel.app/contact.html)
 
 <img src="assets/footer.svg" alt="Thanks for visiting" width="100%">
 
